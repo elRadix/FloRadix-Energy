@@ -10,12 +10,7 @@ import {
   Legend,
   ResponsiveContainer,
 } from "recharts";
-
-const costData = [
-  { system: "Solar", cost: 7500, savings: 30470.7, roi: 306.3 },
-  { system: "Battery", cost: 10600, savings: 15369, roi: 44.9 },
-  { system: "Heat Pump", cost: 15000, savings: 8970.6, roi: -40.2 },
-];
+import { costSavingsData as costData } from "@/constants/dashboardData";
 
 export const CostSavingsChart = () => {
   return (

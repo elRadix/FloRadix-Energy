@@ -7,31 +7,14 @@ import {
   Legend,
   ResponsiveContainer,
 } from "recharts";
-import { useEffect, useState } from "react";
-
-const savingsData = [
-  { name: "Grid Savings", value: 2180, color: "#0EA5E9" },
-  { name: "Feed-in Tariff", value: 280, color: "#8B5CF6" },
-  { name: "Heat Pump Savings", value: 890, color: "#22C55E" },
-  { name: "EV Charging", value: 304, color: "#F97316" },
-];
+import { annualSavingsDistribution as savingsData } from "@/constants/dashboardData";
 
 export const SavingsDistribution = () => {
-  const [key, setKey] = useState(0);
-
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setKey(prev => prev + 1);
-    }, 100);
-
-    return () => clearTimeout(timer);
-  }, []);
-
   return (
     <Card className="p-6">
       <h2 className="text-xl font-semibold mb-4">Annual Savings Distribution</h2>
       <div className="h-[400px]">
-        <ResponsiveContainer width="100%" height="100%" key={key}>
+        <ResponsiveContainer width="100%" height="100%">
           <PieChart>
             <Pie
               data={savingsData}

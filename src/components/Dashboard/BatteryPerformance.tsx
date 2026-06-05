@@ -28,23 +28,7 @@ import {
   TooltipTrigger,
 } from "@/components/ui/tooltip";
 import { StatCard } from "./StatCard";
-
-const batteryData = [
-  { year: 2022, capacity: 100, cycles: 0, efficiency: 95, temperature: 25, chargeRate: 90 },
-  { year: 2023, capacity: 98.3, cycles: 120, efficiency: 94.2, temperature: 26, chargeRate: 88 },
-  { year: 2024, capacity: 96.7, cycles: 240, efficiency: 93.9, temperature: 24, chargeRate: 87 },
-  { year: 2025, capacity: 95, cycles: 356, efficiency: 93.5, temperature: 25, chargeRate: 85 },
-];
-
-const dailyUsageData = [
-  { time: "00:00", charge: 75 },
-  { time: "04:00", charge: 60 },
-  { time: "08:00", charge: 45 },
-  { time: "12:00", charge: 80 },
-  { time: "16:00", charge: 65 },
-  { time: "20:00", charge: 90 },
-  { time: "23:59", charge: 75 },
-];
+import { batteryPerformanceData as batteryData, batteryDailyUsageData as dailyUsageData } from "@/constants/dashboardData";
 
 export const BatteryPerformance = () => {
   return (
