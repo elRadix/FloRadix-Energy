@@ -1,7 +1,6 @@
 import { useState } from "react";
-import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
 import { StatCard } from "@/components/Dashboard/StatCard";
-import { TabContent } from "@/components/Dashboard/TabContent";
 import {
   Battery,
   BatteryCharging,
@@ -50,7 +49,7 @@ const Index = () => {
             <TabsTrigger value="environmental">Environmental</TabsTrigger>
           </TabsList>
 
-          <TabContent value="overview" activeTab={activeTab}>
+          <TabsContent value="overview">
             <div className="grid gap-4 md:grid-cols-4">
               <StatCard
                 title="Total System Output"
@@ -87,9 +86,9 @@ const Index = () => {
               <SavingsDistribution />
               <OverviewSummary />
             </div>
-          </TabContent>
+          </TabsContent>
 
-          <TabContent value="specifications" activeTab={activeTab}>
+          <TabsContent value="specifications">
             <div className="grid gap-4 md:grid-cols-3 mb-6">
               <StatCard
                 title="System Power Rating"
@@ -111,9 +110,9 @@ const Index = () => {
               />
             </div>
             <SystemSpecs />
-          </TabContent>
+          </TabsContent>
 
-          <TabContent value="energy" activeTab={activeTab}>
+          <TabsContent value="energy">
             <div className="grid gap-4 md:grid-cols-3 mb-6">
               <StatCard
                 title="Self-Consumed Solar"
@@ -135,9 +134,9 @@ const Index = () => {
               />
             </div>
             <EnergyChart showDetailed={true} />
-          </TabContent>
+          </TabsContent>
 
-          <TabContent value="battery" activeTab={activeTab}>
+          <TabsContent value="battery">
             <div className="grid gap-4 md:grid-cols-3 mb-6">
               <StatCard
                 title="Cycle Efficiency"
@@ -159,9 +158,9 @@ const Index = () => {
               />
             </div>
             <BatteryPerformance />
-          </TabContent>
+          </TabsContent>
 
-          <TabContent value="financial" activeTab={activeTab}>
+          <TabsContent value="financial">
             <div className="grid gap-4 md:grid-cols-3 mb-6">
               <StatCard
                 title="Total Savings"
@@ -183,9 +182,9 @@ const Index = () => {
               />
             </div>
             <FinancialAnalysis />
-          </TabContent>
+          </TabsContent>
 
-          <TabContent value="environmental" activeTab={activeTab}>
+          <TabsContent value="environmental">
             <div className="grid gap-4 md:grid-cols-3 mb-6">
               <StatCard
                 title="CO₂ Reduction"
@@ -207,7 +206,7 @@ const Index = () => {
               />
             </div>
             <EnvironmentalImpact />
-          </TabContent>
+          </TabsContent>
         </Tabs>
       </div>
     </div>

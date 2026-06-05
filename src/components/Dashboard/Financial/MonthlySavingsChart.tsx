@@ -10,21 +10,7 @@ import {
   Legend,
   ResponsiveContainer,
 } from "recharts";
-
-const monthlyData = [
-  { month: "Jan", savings: 350 },
-  { month: "Feb", savings: 420 },
-  { month: "Mar", savings: 480 },
-  { month: "Apr", savings: 520 },
-  { month: "May", savings: 580 },
-  { month: "Jun", savings: 620 },
-  { month: "Jul", savings: 650 },
-  { month: "Aug", savings: 630 },
-  { month: "Sep", savings: 580 },
-  { month: "Oct", savings: 510 },
-  { month: "Nov", savings: 460 },
-  { month: "Dec", savings: 380 },
-];
+import { monthlySavingsData as monthlyData } from "@/constants/dashboardData";
 
 export const MonthlySavingsChart = () => {
   return (

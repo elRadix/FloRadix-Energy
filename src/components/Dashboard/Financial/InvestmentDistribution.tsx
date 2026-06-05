@@ -7,12 +7,7 @@ import {
   Tooltip,
   ResponsiveContainer,
 } from "recharts";
-
-const investmentBreakdown = [
-  { name: "Solar Panels", value: 7500 },
-  { name: "Battery System", value: 10600 },
-  { name: "Heat Pump", value: 15000 },
-];
+import { investmentDistribution as investmentBreakdown } from "@/constants/dashboardData";
 
 const COLORS = ["#0EA5E9", "#8B5CF6", "#22C55E"];
 
